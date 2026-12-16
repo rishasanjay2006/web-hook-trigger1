@@ -10,7 +10,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running first.py...'
-                bat 'python first.py'
+                bat '"C:\\Users\\Risha Talkad\\AppData\\Local\\Programs\\Python\\Python312\\python.exe" first.py'
             }
         }
         stage('Code Stability Check') {
